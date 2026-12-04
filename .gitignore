@@ -1,0 +1,10 @@
+*.class
+*.log
+sources.txt
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+*.properties
+TransNet/QueryExecutor.java
